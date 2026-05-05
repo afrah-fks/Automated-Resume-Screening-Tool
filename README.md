@@ -6,27 +6,27 @@ An intelligent Resume Screening System built using Python & NLP that analyzes re
 
 This project automates the resume evaluation process by:
 
-Extracting text from resumes (PDF, DOCX, TXT)
-Cleaning and preprocessing textual data
-Identifying relevant skills from resumes
-Comparing resumes with job descriptions using TF-IDF + Cosine Similarity
-Ranking candidates based on relevance
-Highlighting missing skills
-Shortlisting candidates using a smart threshold-based approach
+1.Extracting text from resumes (PDF, DOCX, TXT)
+2.Cleaning and preprocessing textual data
+3.Identifying relevant skills from resumes
+4.Comparing resumes with job descriptions using TF-IDF + Cosine Similarity
+5.Ranking candidates based on relevance
+6.Highlighting missing skills
+7.Shortlisting candidates using a smart threshold-based approach
 
 It also includes an interactive Streamlit dashboard for real-time resume screening.
 
  Key Features
- Resume parsing (PDF, DOCX, TXT)
- Text preprocessing (stopword removal, cleaning)
- Skill extraction & keyword matching
- TF-IDF vectorization
- Cosine similarity scoring
- Candidate ranking
- Smart shortlisting logic (threshold + fallback)
- Missing skill detection
- Interactive dashboard (Streamlit)
- Export results as CSV
+1. Resume parsing (PDF, DOCX, TXT)
+2. Text preprocessing (stopword removal, cleaning)
+3. Skill extraction & keyword matching
+4. TF-IDF vectorization
+5. Cosine similarity scoring
+6. Candidate ranking
+7. Smart shortlisting logic (threshold + fallback)
+8. Missing skill detection
+9. Interactive dashboard (Streamlit)
+10. Export results as CSV
 
 
 Tech Stack
@@ -47,17 +47,21 @@ Streamlit
 cd Automated Resume Screening Tool
 
 2️⃣ Create virtual environment
+
 python -m venv venv
 venv\Scripts\activate   # Windows
 
 3️⃣ Install dependencies
+
 pip install -r requirements.txt
 
 4️⃣ Download NLTK data
+
 import nltk
 nltk.download('stopwords')
 
 ▶️ How to Run
+
 🔹 Run Backend (CLI)
 python main.py
 🔹 Run Streamlit App
