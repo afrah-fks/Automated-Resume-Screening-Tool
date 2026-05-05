@@ -1,0 +1,15 @@
+Name: Karan Singh
+Email: karan.singh@email.com
+Phone: 9090909090
+
+Summary:
+Mechanical Engineer with experience in manufacturing and design.
+
+Skills:
+AutoCAD, SolidWorks, Mechanical Design
+
+Experience:
+Mechanical Engineer - XYZ Industries (2 years)
+
+Education:
+B.Tech in Mechanical Engineering

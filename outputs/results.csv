@@ -1,0 +1,6 @@
+name,score,skills_found,missing_skills
+data_analyst_strong.pdf,53.47,"python, sql, excel, machine learning",
+data_analyst_medium.docx,40.1,"python, sql, excel",machine learning
+data_analyst_average.txt,20.26,"python, excel","sql, machine learning"
+data_analyst_weak.txt,10.98,excel,"sql, python, machine learning"
+reject_case_resume.txt,0.0,,"sql, python, machine learning, excel"
