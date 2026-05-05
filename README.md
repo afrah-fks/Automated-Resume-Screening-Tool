@@ -43,6 +43,7 @@ Streamlit
 Automated-Resume-Screening-Tool/
 │
 ├── resumes/              # Sample resumes (PDF/DOCX/TXT)
+├── data/                 # Job description / skill files (optional)
 ├── src/                  # Core modules
 │   ├── extractor.py
 │   ├── cleaner.py
@@ -52,12 +53,15 @@ Automated-Resume-Screening-Tool/
 │
 ├── outputs/              # Generated results (CSV)
 ├── images/               # Screenshots for README
+├── docs/                 # Project documentation (optional)
 │
 ├── app.py                # Streamlit UI
 ├── main.py               # Backend pipeline
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
+
 ⚙️ Installation
 1️⃣ Clone the repository
 
