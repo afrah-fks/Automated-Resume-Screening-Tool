@@ -39,27 +39,6 @@ NLTK
 Streamlit
 
 
- Project Structure
-Automated-Resume-Screening-Tool/
-│
-├── resumes/              # Sample resumes (PDF/DOCX/TXT)
-├── data/                 # Job description / skill files (optional)
-├── src/                  # Core modules
-│   ├── extractor.py
-│   ├── cleaner.py
-│   ├── skill_matcher.py
-│   ├── scorer.py
-│   └── ranker.py
-│
-├── outputs/              # Generated results (CSV)
-├── images/               # Screenshots for README
-├── docs/                 # Project documentation (optional)
-│
-├── app.py                # Streamlit UI
-├── main.py               # Backend pipeline
-├── requirements.txt
-├── README.md
-└── .gitignore
 
 
 ⚙️ Installation
@@ -94,17 +73,28 @@ Screenshots
 ![Terminal](images/terminal_output.png)
 
 How It Works
+
+
 Upload resumes
+
 Enter job description & required skills
+
 Text is extracted and cleaned
+
 Skills are identified using keyword matching
+
 TF-IDF converts text into vectors
+
 Cosine similarity computes match score
+
 Skill bonus improves scoring accuracy
+
 Candidates are ranked and shortlisted
 
-Shortlisting Logic
+Shortlisting Logic:
+
 Candidates with score ≥ 20% are shortlisted
+
 If fewer than 2 candidates meet the threshold → Top 2 are selected
 
 This ensures realistic and non-empty shortlists.
@@ -114,5 +104,7 @@ Use Case
 This tool helps:
 
 Recruiters screen resumes faster
+
 Identify top candidates
+
 Reduce manual effort in hiring
